@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:45:22Z",
+  "generated_at": "2026-12-01T11:54:04Z",
   "series": [
     {
       "date": "2008-12-02",
@@ -76911,18 +76911,35 @@
     },
     {
       "date": "2026-11-27",
-      "umsi": 35.2,
-      "stress": 87.7,
-      "fragility": 15.7,
+      "umsi": 37.3,
+      "stress": 84.2,
+      "fragility": 17.2,
       "sp500": 7297.49,
       "quality": 1.0,
       "scores": {
-        "term": 3.0,
-        "credit": 10.6,
+        "term": 5.9,
+        "credit": 12.5,
         "breadth": 99.4,
-        "vix": 10.6,
+        "vix": 18.4,
         "put_call": 58.2,
         "drawdown": 28.7,
+        "aaii": 45.7
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "umsi": 37.7,
+      "stress": 83.8,
+      "fragility": 18.9,
+      "sp500": 7344.73,
+      "quality": 1.0,
+      "scores": {
+        "term": 5.9,
+        "credit": 12.5,
+        "breadth": 97.4,
+        "vix": 18.4,
+        "put_call": 64.7,
+        "drawdown": 30.3,
         "aaii": 45.7
       }
     }
@@ -77055,7 +77072,7 @@
       "std_6m": 8.6,
       "hit_6m": 78.0,
       "return_12m": 11.2,
-      "std_12m": 12.0,
+      "std_12m": 11.9,
       "hit_12m": 82.0
     },
     {
