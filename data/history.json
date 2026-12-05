@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:15:49Z",
+  "generated_at": "2026-12-05T04:25:20Z",
   "series": [
     {
       "date": "2008-12-02",
@@ -76962,19 +76962,53 @@
     },
     {
       "date": "2026-12-02",
-      "umsi": 46.8,
-      "stress": 70.1,
-      "fragility": 24.5,
-      "sp500": 7416.19,
+      "umsi": 52.2,
+      "stress": 65.5,
+      "fragility": 31.1,
+      "sp500": 7401.26,
       "quality": 1.0,
       "scores": {
-        "term": 30.7,
-        "credit": 15.8,
-        "breadth": 98.2,
-        "vix": 38.4,
+        "term": 39.8,
+        "credit": 17.1,
+        "breadth": 98.1,
+        "vix": 45.8,
         "put_call": 64.7,
-        "drawdown": 33.6,
-        "aaii": 45.7
+        "drawdown": 32.9,
+        "aaii": 91.7
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "umsi": 40.4,
+      "stress": 65.8,
+      "fragility": 50.2,
+      "sp500": 7405.98,
+      "quality": 0.8,
+      "scores": {
+        "term": 39.1,
+        "credit": 17.0,
+        "breadth": null,
+        "vix": 44.9,
+        "put_call": 64.7,
+        "drawdown": 33.2,
+        "aaii": 91.7
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "umsi": 47.7,
+      "stress": 66.8,
+      "fragility": 25.3,
+      "sp500": 7297.07,
+      "quality": 1.0,
+      "scores": {
+        "term": 39.0,
+        "credit": 17.0,
+        "breadth": 100.0,
+        "vix": 44.8,
+        "put_call": 23.2,
+        "drawdown": 28.7,
+        "aaii": 91.7
       }
     }
   ],
@@ -77077,7 +77111,7 @@
     },
     {
       "range": "30–45",
-      "observations": 285,
+      "observations": 286,
       "sampling": "first_entry",
       "return_1m": 0.9,
       "std_1m": 5.0,
@@ -77085,7 +77119,7 @@
       "return_3m": 3.2,
       "std_3m": 7.3,
       "hit_3m": 73.0,
-      "return_6m": 6.9,
+      "return_6m": 6.8,
       "std_6m": 9.6,
       "hit_6m": 77.0,
       "return_12m": 13.6,
@@ -77094,7 +77128,7 @@
     },
     {
       "range": "45–65",
-      "observations": 404,
+      "observations": 405,
       "sampling": "first_entry",
       "return_1m": 0.8,
       "std_1m": 3.7,
@@ -77118,7 +77152,7 @@
       "hit_1m": 67.0,
       "return_3m": 2.6,
       "std_3m": 5.3,
-      "hit_3m": 76.0,
+      "hit_3m": 75.0,
       "return_6m": 5.7,
       "std_6m": 7.3,
       "hit_6m": 82.0,
@@ -77133,9 +77167,9 @@
       "return_1m": 0.7,
       "std_1m": 2.8,
       "hit_1m": 65.0,
-      "return_3m": 2.2,
+      "return_3m": 2.1,
       "std_3m": 4.5,
-      "hit_3m": 71.0,
+      "hit_3m": 70.0,
       "return_6m": 4.6,
       "std_6m": 5.7,
       "hit_6m": 77.0,
