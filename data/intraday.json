@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:48:48Z",
+  "generated_at": "2026-12-08T08:15:16Z",
   "status": "ok",
   "sp500": {
     "value": 7222.54,
@@ -10,12 +10,12 @@
     "source": "Yahoo Finance chart endpoint"
   },
   "vix": {
-    "value": 23.26,
-    "change_pct": 7.34,
-    "source_date": "2026-12-07",
-    "updated_at": "2026-12-07T21:15:00Z",
-    "stale": false,
-    "source": "Yahoo Finance chart endpoint"
+    "value": 21.67,
+    "change_pct": 17.39,
+    "source_date": "2026-12-04",
+    "updated_at": "2026-12-08T08:15:17Z",
+    "stale": true,
+    "source": "FRED VIXCLS daily fallback"
   },
   "vix3m": {
     "value": 23.8,
