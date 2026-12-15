@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-12T12:20:49Z",
+  "generated_at": "2026-12-15T16:51:31Z",
   "status": "ok",
   "umsi": {
-    "value": 37.0,
+    "value": 38.1,
     "regime": "CAUTIOUS",
     "calculation_quality": 1.0
   },
   "stress": {
-    "value": 88.7,
+    "value": 87.1,
     "status": "CRISIS",
     "quality": 1.0
   },
   "fragility": {
-    "value": 19.0,
+    "value": 20.0,
     "status": "LOW",
     "quality": 1.0
   },
   "market": {
     "sp500": {
-      "value": 7066.17,
-      "change_pct": 0.28,
-      "drawdown_52w": -9.63,
+      "value": 6961.66,
+      "change_pct": -0.33,
+      "drawdown_52w": -10.96,
       "status": "Correction",
-      "source_date": "2026-12-11",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     }
   },
   "indicators": {
     "term": {
       "label": "VIX / VIX3M Term Structure",
-      "raw_value": 1.0155,
-      "percentile": 96.6,
-      "score": 3.4,
+      "raw_value": 0.982,
+      "percentile": 90.4,
+      "score": 9.6,
       "weight": 0.2,
       "effective_weight": 0.2,
-      "contribution": 0.68,
+      "contribution": 1.92,
       "status": "Extreme Fear",
-      "source_date": "2026-12-10",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "source_date": "2026-12-14",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "credit": {
       "label": "High Yield Credit Spread / OAS",
-      "raw_value": 3.76,
-      "percentile": 89.0,
-      "score": 11.0,
+      "raw_value": 3.85,
+      "percentile": 92.0,
+      "score": 8.0,
       "weight": 0.2,
       "effective_weight": 0.2,
-      "contribution": 2.2,
+      "contribution": 1.6,
       "status": "Extreme Fear",
-      "source_date": "2026-12-10",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "source_date": "2026-12-14",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "breadth": {
       "label": "Market Breadth (RSP/SPY Proxy)",
-      "raw_value": 0.0659,
+      "raw_value": 0.0699,
       "percentile": 99.5,
       "score": 99.5,
       "weight": 0.2,
       "effective_weight": 0.2,
       "contribution": 19.9,
       "status": "Complacent",
-      "source_date": "2026-12-11",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "vix": {
       "label": "VIX Level",
-      "raw_value": 26.23,
-      "percentile": 88.9,
-      "score": 11.1,
+      "raw_value": 24.61,
+      "percentile": 84.4,
+      "score": 15.6,
       "weight": 0.15,
       "effective_weight": 0.15,
-      "contribution": 1.66,
-      "status": "Extreme Fear",
-      "source_date": "2026-12-10",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "contribution": 2.34,
+      "status": "Fear",
+      "source_date": "2026-12-14",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "put_call": {
@@ -90,20 +90,20 @@
       "contribution": 5.95,
       "status": "Neutral",
       "source_date": "2026-12-11",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "drawdown": {
       "label": "S&P 500 52-Week Drawdown",
-      "raw_value": -0.0963,
-      "percentile": 21.8,
-      "score": 21.8,
+      "raw_value": -0.1096,
+      "percentile": 19.4,
+      "score": 19.4,
       "weight": 0.1,
       "effective_weight": 0.1,
-      "contribution": 2.18,
+      "contribution": 1.94,
       "status": "Fear",
-      "source_date": "2026-12-11",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     },
     "aaii": {
@@ -116,7 +116,7 @@
       "contribution": 4.46,
       "status": "Strong Risk-On",
       "source_date": "2026-12-09",
-      "updated_at": "2026-12-12T12:20:49Z",
+      "updated_at": "2026-12-15T16:51:31Z",
       "stale": false
     }
   },
