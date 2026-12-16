@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:21:40Z",
+  "generated_at": "2026-12-16T10:12:56Z",
   "status": "ok",
   "sp500": {
     "value": 6893.46,
@@ -10,10 +10,10 @@
     "source": "Yahoo Finance chart endpoint"
   },
   "vix": {
-    "value": 25.4,
-    "change_pct": 3.21,
-    "source_date": "2026-12-15",
-    "updated_at": "2026-12-15T21:15:00Z",
+    "value": 24.45,
+    "change_pct": -3.74,
+    "source_date": "2026-12-16",
+    "updated_at": "2026-12-16T09:57:46Z",
     "stale": false,
     "source": "Yahoo Finance chart endpoint"
   },

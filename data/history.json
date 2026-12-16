@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:51:31Z",
+  "generated_at": "2026-12-16T10:13:26Z",
   "series": [
     {
       "date": "2008-12-02",
@@ -77115,9 +77115,9 @@
     },
     {
       "date": "2026-12-15",
-      "umsi": 38.1,
+      "umsi": 33.6,
       "stress": 87.1,
-      "fragility": 20.0,
+      "fragility": 15.5,
       "sp500": 6961.66,
       "quality": 1.0,
       "scores": {
@@ -77125,7 +77125,7 @@
         "credit": 8.0,
         "breadth": 99.5,
         "vix": 15.6,
-        "put_call": 59.5,
+        "put_call": 14.7,
         "drawdown": 19.4,
         "aaii": 89.2
       }

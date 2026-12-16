@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T16:51:31Z",
+  "generated_at": "2026-12-16T10:13:26Z",
   "status": "ok",
   "umsi": {
-    "value": 38.1,
+    "value": 33.6,
     "regime": "CAUTIOUS",
     "calculation_quality": 1.0
   },
@@ -12,7 +12,7 @@
     "quality": 1.0
   },
   "fragility": {
-    "value": 20.0,
+    "value": 15.5,
     "status": "LOW",
     "quality": 1.0
   },
@@ -23,7 +23,7 @@
       "drawdown_52w": -10.96,
       "status": "Correction",
       "source_date": "2026-12-15",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     }
   },
@@ -37,8 +37,8 @@
       "effective_weight": 0.2,
       "contribution": 1.92,
       "status": "Extreme Fear",
-      "source_date": "2026-12-14",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "credit": {
@@ -50,8 +50,8 @@
       "effective_weight": 0.2,
       "contribution": 1.6,
       "status": "Extreme Fear",
-      "source_date": "2026-12-14",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "breadth": {
@@ -64,7 +64,7 @@
       "contribution": 19.9,
       "status": "Complacent",
       "source_date": "2026-12-15",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "vix": {
@@ -76,21 +76,21 @@
       "effective_weight": 0.15,
       "contribution": 2.34,
       "status": "Fear",
-      "source_date": "2026-12-14",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "put_call": {
       "label": "Equity Put/Call Ratio",
-      "raw_value": 0.58,
-      "percentile": 40.5,
-      "score": 59.5,
+      "raw_value": 0.66,
+      "percentile": 85.3,
+      "score": 14.7,
       "weight": 0.1,
       "effective_weight": 0.1,
-      "contribution": 5.95,
-      "status": "Neutral",
-      "source_date": "2026-12-11",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "contribution": 1.47,
+      "status": "Extreme Fear",
+      "source_date": "2026-12-15",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "drawdown": {
@@ -103,7 +103,7 @@
       "contribution": 1.94,
       "status": "Fear",
       "source_date": "2026-12-15",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     },
     "aaii": {
@@ -116,7 +116,7 @@
       "contribution": 4.46,
       "status": "Strong Risk-On",
       "source_date": "2026-12-09",
-      "updated_at": "2026-12-15T16:51:31Z",
+      "updated_at": "2026-12-16T10:13:26Z",
       "stale": false
     }
   },
