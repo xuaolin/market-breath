@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T21:32:49Z",
+  "generated_at": "2026-12-17T02:04:36Z",
   "status": "ok",
   "sp500": {
     "value": 6974.08,
-    "change_pct": 1.17,
+    "change_pct": -0.15,
     "source_date": "2026-12-16",
     "updated_at": "2026-12-16T21:00:00Z",
     "stale": false,
