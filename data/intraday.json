@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T18:13:57Z",
+  "generated_at": "2026-12-17T22:22:46Z",
   "status": "ok",
   "sp500": {
-    "value": 7179.64,
-    "change_pct": 2.95,
+    "value": 7196.6,
+    "change_pct": 3.19,
     "source_date": "2026-12-17",
-    "updated_at": "2026-12-17T18:13:56Z",
+    "updated_at": "2026-12-17T21:00:00Z",
     "stale": false,
     "source": "Yahoo Finance chart endpoint"
   },
   "vix": {
-    "value": 20.63,
-    "change_pct": -13.21,
+    "value": 20.38,
+    "change_pct": -14.26,
     "source_date": "2026-12-17",
-    "updated_at": "2026-12-17T17:58:46Z",
+    "updated_at": "2026-12-17T21:15:00Z",
     "stale": false,
     "source": "Yahoo Finance chart endpoint"
   },
   "vix3m": {
-    "value": 22.35,
-    "change_pct": -8.81,
+    "value": 22.01,
+    "change_pct": -10.2,
     "source_date": "2026-12-17",
-    "updated_at": "2026-12-17T17:58:46Z",
+    "updated_at": "2026-12-17T21:00:00Z",
     "stale": false,
     "source": "Yahoo Finance chart endpoint"
   }
