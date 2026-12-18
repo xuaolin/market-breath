@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:18:09Z",
+  "generated_at": "2026-12-18T02:25:31Z",
   "series": [
     {
       "date": "2008-12-02",
@@ -77132,19 +77132,36 @@
     },
     {
       "date": "2026-12-16",
-      "umsi": 32.7,
-      "stress": 87.9,
-      "fragility": 14.7,
+      "umsi": 33.6,
+      "stress": 85.2,
+      "fragility": 14.0,
       "sp500": 6974.08,
       "quality": 1.0,
       "scores": {
-        "term": 9.4,
-        "credit": 6.9,
+        "term": 14.0,
+        "credit": 7.3,
         "breadth": 99.8,
-        "vix": 13.7,
+        "vix": 18.3,
         "put_call": 10.5,
         "drawdown": 19.7,
-        "aaii": 89.2
+        "aaii": 71.1
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "umsi": 34.0,
+      "stress": 84.0,
+      "fragility": 15.3,
+      "sp500": 7196.6,
+      "quality": 1.0,
+      "scores": {
+        "term": 14.0,
+        "credit": 7.3,
+        "breadth": 98.6,
+        "vix": 18.3,
+        "put_call": 10.5,
+        "drawdown": 25.9,
+        "aaii": 71.1
       }
     }
   ],
@@ -77234,7 +77251,7 @@
       "sampling": "first_entry",
       "return_1m": 1.8,
       "std_1m": 6.6,
-      "hit_1m": 73.0,
+      "hit_1m": 72.0,
       "return_3m": 5.7,
       "std_3m": 8.4,
       "hit_3m": 82.0,
@@ -77289,7 +77306,7 @@
       "return_3m": 2.5,
       "std_3m": 5.4,
       "hit_3m": 75.0,
-      "return_6m": 5.7,
+      "return_6m": 5.6,
       "std_6m": 7.3,
       "hit_6m": 81.0,
       "return_12m": 9.9,
