@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:10:43Z",
+  "generated_at": "2026-12-26T03:04:55Z",
   "status": "ok",
   "umsi": {
     "value": 70.1,
@@ -23,7 +23,7 @@
       "drawdown_52w": -4.96,
       "status": "Normal Pullback",
       "source_date": "2026-12-24",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     }
   },
@@ -37,8 +37,8 @@
       "effective_weight": 0.2,
       "contribution": 18.62,
       "status": "Complacent",
-      "source_date": "2026-12-23",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "source_date": "2026-12-24",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "credit": {
@@ -50,8 +50,8 @@
       "effective_weight": 0.2,
       "contribution": 3.18,
       "status": "Fear",
-      "source_date": "2026-12-23",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "source_date": "2026-12-24",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "breadth": {
@@ -64,7 +64,7 @@
       "contribution": 19.84,
       "status": "Complacent",
       "source_date": "2026-12-24",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "vix": {
@@ -76,8 +76,8 @@
       "effective_weight": 0.15,
       "contribution": 10.76,
       "status": "Risk-On",
-      "source_date": "2026-12-23",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "source_date": "2026-12-24",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "put_call": {
@@ -90,7 +90,7 @@
       "contribution": 9.49,
       "status": "Complacent",
       "source_date": "2026-12-24",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "drawdown": {
@@ -103,7 +103,7 @@
       "contribution": 3.54,
       "status": "Cautious",
       "source_date": "2026-12-24",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     },
     "aaii": {
@@ -116,7 +116,7 @@
       "contribution": 4.62,
       "status": "Complacent",
       "source_date": "2026-12-23",
-      "updated_at": "2026-12-25T03:10:43Z",
+      "updated_at": "2026-12-26T03:04:55Z",
       "stale": false
     }
   },
