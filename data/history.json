@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:32:44Z",
+  "generated_at": "2026-12-31T03:43:30Z",
   "series": [
     {
       "date": "2008-12-02",
@@ -77268,18 +77268,35 @@
     },
     {
       "date": "2026-12-29",
-      "umsi": 63.0,
-      "stress": 47.1,
+      "umsi": 63.3,
+      "stress": 46.8,
       "fragility": 37.0,
       "sp500": 7393.4,
       "quality": 1.0,
       "scores": {
-        "term": 79.6,
-        "credit": 16.9,
+        "term": 81.3,
+        "credit": 17.4,
         "breadth": 99.4,
-        "vix": 73.3,
+        "vix": 72.6,
         "put_call": 48.1,
         "drawdown": 33.9,
+        "aaii": 92.3
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "umsi": 60.8,
+      "stress": 47.5,
+      "fragility": 34.5,
+      "sp500": 7331.44,
+      "quality": 1.0,
+      "scores": {
+        "term": 81.3,
+        "credit": 17.4,
+        "breadth": 99.3,
+        "vix": 72.5,
+        "put_call": 26.8,
+        "drawdown": 30.6,
         "aaii": 92.3
       }
     }
