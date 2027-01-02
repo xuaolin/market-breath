@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:41:35Z",
+  "generated_at": "2027-01-02T01:50:02Z",
   "status": "ok",
   "sp500": {
     "value": 7265.61,
@@ -13,7 +13,7 @@
     "value": 16.82,
     "change_pct": 8.17,
     "source_date": "2026-12-30",
-    "updated_at": "2027-01-01T20:41:35Z",
+    "updated_at": "2027-01-02T01:50:02Z",
     "stale": true,
     "source": "FRED VIXCLS daily fallback"
   },
